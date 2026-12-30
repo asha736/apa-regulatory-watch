@@ -1,9 +1,9 @@
 name: Sync 4 Regulatory Lists
 
 on:
-  workflow_dispatch: # Enables the 1-click "Run workflow" button
+  workflow_dispatch:
   schedule:
-    - cron: "0 6 1 * *" # Runs automatically on the 1st of every month at 06:00 UTC
+    - cron: "0 6 1 * *"
 
 permissions:
   contents: write
@@ -30,7 +30,7 @@ jobs:
       - name: Install Playwright Chromium
         run: playwright install --with-deps chromium
 
-     - name: Run regulatory list sync
+      - name: Run regulatory list sync
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq xvfb
           xvfb-run -a python sync.py
@@ -52,8 +52,3 @@ jobs:
           else
             echo "No changes to commit."
           fi
-
-      # Uncomment these 3 lines after your new Cloudflare Worker is live:
-      # - name: Notify Cloudflare Worker to refresh cache
-      #   run: |
-      #     curl -X POST https://YOUR_WORKER_URL.workers.dev/api/refresh-from-github
