@@ -30,8 +30,10 @@ jobs:
       - name: Install Playwright Chromium
         run: playwright install --with-deps chromium
 
-      - name: Run regulatory list sync
-        run: python sync.py
+     - name: Run regulatory list sync
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq xvfb
+          xvfb-run -a python sync.py
 
       - name: Upload synced CSV as downloadable artifact
         uses: actions/upload-artifact@v4
