@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-30",
+  "lists": {
+    "SVHC": {
+      "status": "error",
+      "rows": 0,
+      "detail": "`Import html5lib` failed.  Use pip, conda, or your preferred package management tool to install the html5lib package."
+    },
+    "Annex XIV": {
+      "status": "error",
+      "rows": 0,
+      "detail": "`Import html5lib` failed.  Use pip, conda, or your preferred package management tool to install the html5lib package."
+    },
+    "Annex XVII": {
+      "status": "error",
+      "rows": 0,
+      "detail": "`Import html5lib` failed.  Use pip, conda, or your preferred package management tool to install the html5lib package."
+    },
+    "Prop 65": {
+      "status": "ok",
+      "rows": 991,
+      "detail": "Downloaded 991 rows directly."
+    }
+  },
+  "total_unique_cas": 0
+}
